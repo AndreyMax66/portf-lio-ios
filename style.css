@@ -1,94 +1,48 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 body{
-    text-align: center;
-    color: aliceblue;
     margin: auto;
-    font-family: "Poppins", sans-serif;
-    font-weight: 200;
-    font-style: normal;
-    background-color: #7b432e;
 }
-header{
-    padding: 20px;
-    background-color:  #542a15;
+div{
+color: aliceblue;
+
+}
+.inicio{
+    background-image: url(images/correto3.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100%;
+    padding: 400px;
+    background-color: #004aad;
     
 }
-#ul-habilidades{
-    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.testa{
+font-size: 50px;
+margin-left: -300px;
+margin-top: -160px;
+}
+.testa2{
 
-    font-family: "Montserrat", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 300;
-    font-style: normal;
-}
-nav{
-    
-    padding: 10px;
-    margin: 20px;
-}
-#sobre-mim{
-    color: black;
-    background-color: #623321;
-    border-radius: 12px;
-    padding: 10px;
-}
-#habilidades{
-    color: black;
-    background-color: #623321;
-    border-radius: 12px;
-    padding: 10px;
+    font-size: 50px;
+margin-left: -300px;
+background-color: rgb(31, 30, 30);
+display: inline;
 
-}
-#meus-projetos{
-    color: black;
-    background-color: #623321;
-    border-radius: 12px;
-    padding: 10px;
-}
-#contato{
-    color: black;
-  background-color: #623321;
-    border-radius: 12px;
-    padding: 10px;
-
-}
-#h2habilidades{
-    font-size: 40px;
-    font-family: "PT Serif", serif;
-    font-weight: 400;
-    font-style: normal;
-}
-#h2meus-projetos{
-    font-family: "PT Serif", serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 40px;
-}
-#h2contato{
-    font-family: "PT Serif", serif;
-  font-weight: 400;
-  font-style: normal;
-    font-size: 40px;
-}
-
-#h2sobre-mim{
-    font-family: "PT Serif", serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 40px;
-}
-#h2sobre-mim, #psobre-mim{
-   margin-left: 120px;
-}
-#paginasobremim{
-
-    
-    display: inline-block;
 }
 
 
-#conteudosobre-mim{
-    display: inline-block;
+.sobre-mim{
+    background-image: url(images/correto4.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100%;
+    padding: 400px;
+    background-color: #004aad;
+}
+.desenvolvedor{
+
+    background-color: black;
 }
