@@ -36,7 +36,7 @@ display: inline;
 
 .sobre-mim{
     background-image: url(images/correto4.png);
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
     width: 100%;
     padding: 400px;
@@ -45,4 +45,6 @@ display: inline;
 .desenvolvedor{
 
     background-color: black;
+    padding: 5px;
+    display: inline-block;
 }
