@@ -1,0 +1,54 @@
+body{
+    margin: auto;
+}
+div{
+color: aliceblue;
+
+}
+.inicio{
+    background-image: url(images/correto3.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 100%;
+    padding: 400px;
+    background-color: #004aad;
+    
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.testa{
+font-size: 50px;
+margin-left: -300px;
+margin-top: -160px;
+}
+.testa2{
+
+    font-size: 50px;
+margin-left: -300px;
+background-color: rgb(31, 30, 30);
+display: inline;
+
+}
+
+
+.sobre-mim{
+    background-image: url(images/correto4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    padding: 400px;
+    background-color: #004aad;
+}
+.desenvolvedor{
+
+    background-color: black;
+    padding: 5px;
+    display: inline-block;
+}
+
+ul{
+    list-style: none;
+}
